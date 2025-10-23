@@ -3,6 +3,12 @@ module "rg" {
   name     = "sonupandit"
   location = "eastus"
 }
+module "rg" {
+  source   = "../child/rg"
+  name     = "sonupandit1"
+  location = "eastus"
+}
+
 
 module "vent" {
   depends_on          = [module.rg]
