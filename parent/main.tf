@@ -1,13 +1,9 @@
 module "rg" {
   source   = "../child/rg"
-  name     = "sonupandit"
+  name     = "sonupandit125"
   location = "eastus"
 }
-module "rg" {
-  source   = "../child/rg"
-  name     = "sonupandit1"
-  location = "eastus"
-}
+
 
 
 module "vent" {
