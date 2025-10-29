@@ -3,6 +3,12 @@ module "rg" {
   name     = "sonupandit125"
   location = "eastus"
 }
+module "rg" {
+  source   = "../child/rg"
+  name     = "sonupandit130"
+  location = "eastus"
+}
+
 
 
 
